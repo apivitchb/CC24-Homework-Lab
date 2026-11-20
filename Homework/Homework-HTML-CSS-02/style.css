@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    color: rgb(234, 235, 236);
+    font-family: sans-serif ;
+}
+.big-container{
+    width: auto;
+    height: 100vh;
+    background: url(./pic/pexels-photo-2078266.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    right: 100px;
+    padding-top: 5px;
+    
+}
+.home > a{
+    text-decoration: none;
+}
+.container{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 200px;
+}
+.subcontainer1{
+    font-size: 40px;
+}
+.subcontainer2{
+    width: 50%;
+    max-width: 700px;
+    font-size: 20px;
+    margin: 20px;
+}
+.progress-bar{
+    width: 100%;
+    height: 12px;
+    background: #eee;
+}
+.progress{
+    width: 70%;
+    height: 100%;
+    background-color: #8aadff;
+}
+.percentage{
+    display: flex;
+    justify-content: space-between;
+}
+.subcontainer3{
+    background-color: #8aadff;
+    border-radius: 5px;
+    padding-inline: 30px;
+    padding-block: 10px;
+}
+.subcontainer3 > p{
+    color: black;
+}
+.subcontainer4{
+    width: 40%;
+    max-width: 300px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+
+}
+.subcontainer4 > img{
+    height: 30px;
+}
+.bottom-bar{
+    position: absolute;
+    width: 80%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin-inline: auto;
+    /* ถ้าจะ magin-inline กับ absolute ต้องกำหนด left, right = 0
+    เพราะ default เป็น auto */
+    text-align: center;
+    margin-bottom: 10px;
+    opacity: 20%;
+}
+.bottom-bar hr{
+    border: rgb(153, 144, 144) solid 1px;
+    margin-bottom: 10px;
+}

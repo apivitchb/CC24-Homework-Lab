@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Google Docs course cover">
+    <!-- Original course-cover composition for CSS homework, incorporating Font Awesome Free file-lines icon, CC BY 4.0 -->
+    <defs>
+      <linearGradient id="cover" x1="0" y1="0" x2="0.9" y2="1">
+        <stop offset="0" stop-color="#55A6F7"/><stop offset="1" stop-color="#4D91E3"/>
+      </linearGradient>
+      <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect width="400" height="400" rx="42" fill="url(#cover)"/>
+    <circle cx="365" cy="65" r="140" fill="#fff" opacity=".055"/>
+    <rect x="187" y="-10" width="120" height="350" rx="56" fill="url(#shine)" transform="rotate(-16 240 155)"/>
+    <rect x="57" y="56" width="84" height="84" rx="20" fill="#fff" opacity=".94"/>
+    <g transform="translate(85.00 79.00) scale(0.09375)" fill="#55A6F7" opacity=".9"><path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-288-128 0c-17.7 0-32-14.3-32-32L224 0 64 0zM256 0l0 128 128 0L256 0zM112 256l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16z" /></g>
+    <text x="57" y="234" font-size="34" font-family="Arial,Helvetica,sans-serif" font-weight="700" fill="#fff">Google Docs</text>
+    <text x="57" y="273" font-size="19" font-family="Arial,Helvetica,sans-serif" fill="#fff" opacity=".86">Used for business</text>
+    <rect x="57" y="315" width="70" height="5" rx="2.5" fill="#fff" opacity=".28"/>
+    </svg>

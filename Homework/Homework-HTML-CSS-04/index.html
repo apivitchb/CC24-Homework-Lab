@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Homework [04] : Shopping-cart Page</title>
+</head>
+<body>
+    <div class="background">
+        <header class="web-header">
+            <div class="nav-left">
+                <img src="./shopping-cart-free-assets/assets/brand/job-passcard-inspired.png" alt="logo">
+            </div>
+            <nav class="nav-center">
+                <a href="#">ABOUT US</a>
+                <a href="#">PASSCARD</a>
+                <a href="#">PROFILE</a>
+            </nav>
+            <div class="nav-right">
+                <button type="button" aria-label="Search">
+                    <img src="./shopping-cart-free-assets/assets/icons/magnifying-glass.svg" alt="Search">
+                </button>
+                <button class="cart-button" type="button" aria-label="Shopping-cart">
+                    <img src="./shopping-cart-free-assets/assets/icons/cart-shopping.svg" alt="Shopping-cart">
+                    <span class="badge">9</span>
+                </button>
+                <a href="#">LOGIN</a>
+                <a href="#">SIGN UP</a>
+            </div>
+        </header>
+
+        <div class="body">
+            <h1 class="myCart">My Cart</h1>
+            <div class="sub-body">
+                <div class="item-selection">
+                    <div class="googledoc">
+                        <button class="trash-button">
+                            <img class="trash" src="./shopping-cart-free-assets/assets/icons/trash-can.svg" alt="">
+                        </button>
+                            <img class="banner" src="./shopping-cart-free-assets/assets/covers/google-docs-cover.png" alt="">
+                        <div class="item-detail">
+                            <h3>Google Docs</h3>
+                            <div class="level-dot">
+                                <div class="dot">
+                                    <span class="active"></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>  
+                                <select name="level_gd" id="level_gd">
+                                    <option value="1/3">LV 1-3</option>
+                                    <option value="2/3">LV 2-3</option>
+                                    <option value="3/3">LV 3-3</option>
+                                </select>
+                            </div>
+                            <p>THB 150</p>
+                        </div>
+                    </div>
+                    <div class="googleslide">
+                        <button class="trash-button">
+                            <img class="trash" src="./shopping-cart-free-assets/assets/icons/trash-can.svg" alt="">
+                        </button>
+                            <img class="banner" src="./shopping-cart-free-assets/assets/covers/google-slides-cover.png" alt="">
+                        <div class="item-detail">
+                            <h3>Google Slides</h3>
+                            <div class="level-dot">
+                                <div class="dot">
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span></span>
+                                </div>
+                                <select name="level_gs" id="level_gs">
+                                    <option value="1/4">LV 1-4</option>
+                                    <option value="2/4">LV 2-4</option>
+                                    <option value="3/4">LV 3-4</option>
+                                    <option value="4/4">LV 4-4</option>
+                                </select>
+                            </div>
+                            <p>THB 150</p>
+                        </div>                    
+                    </div>
+                </div>
+                <div class="order-info">
+                    <div class="sub-order-info1">
+                        <h2>Order info</h2>
+                        <div class="total-info">
+                            <h3>Subtotal</h3>
+                            <p>THB 300</p>
+                        </div>
+                        <div class="promotion">
+                            <img src="./shopping-cart-free-assets/assets/icons/ticket.svg" alt="">
+                            <input type="text" placeholder="Promotion code">
+                            <button type="submit" class="apply">Apply</button>
+                        </div>
+                    </div>
+                    <div class="sub-order-info1">
+                        <div class="total-payment">
+                            <h3>Total payment</h3>
+                            <p>THB 300</p>
+                        </div>
+                        <button type="submit" class="checkout">LOG IN TO CHECKOUT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

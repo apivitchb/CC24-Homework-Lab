@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    text-align: center;
+    background-color: black;
+    color: whitesmoke;
+}
+.container{
+    height: 100vh;
+    background-color: rgb(194, 197, 197);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    width: 200px;
+    height: 260px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(232, 9, 9);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.card > .close{
+    position: absolute;
+    font-weight: bold;
+    font-size: 15px;
+    left: 5px;
+    top: 5px;
+    z-index: 1px;
+    opacity: 50%;
+}
+.number{
+    position: absolute;
+    width: 50px;
+    right: -25px;
+    top : -25px;
+    z-index: 1;
+}
+.profile{
+    width: 100%;
+}
+.description{
+    border-top: solid black 1px;
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+.description > p{
+    font-weight: bold;
+    font-size: 20px;
+    
+}

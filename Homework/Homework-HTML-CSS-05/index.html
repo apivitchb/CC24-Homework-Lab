@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/output.css" />
+    <title>Home Page</title>
+  </head>
+
+  <body class="flex flex-col gap-10 min-h-screen">
+    <header class="flex-1">
+      <nav class="flex justify-end gap-5 mr-10">
+        <a href="./works.html">Works</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 w-[80%] border-2 mx-auto max-w-300">
+      <section>
+        <div class="flex bg-amber-100 gap-10 justify-between items-center">
+          <div class="flex flex-col items-start gap-5">
+            <h1 class="text-3xl font-bold">
+              Hi, I am John, Creative Technologist
+            </h1>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat duis enim velit mollit.
+              Exercitation veniam consequat sunt nostrud amet.
+            </p>
+            <button class="px-5 py-2 bg-red-400">Download Resume</button>
+          </div>
+
+          <img
+            class="w-30 h-30 object-cover rounded-full"
+            src="./pic/pokemon.jpg"
+            alt="Profile image"
+          />
+        </div>
+      </section>
+
+      <section class="bg-blue-300">
+        <header class="flex justify-between">
+          <h2>Recent post</h2>
+          <button>View all</button>
+        </header>
+
+        <div class="flex gap-10">
+          <article class="flex flex-col gap-5 p-5 bg-amber-100">
+            <h3 class="text-2xl font-bold">
+              Making a design system from scratch
+            </h3>
+            <p>12 Feb 2020 || Design, Pattern</p>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat duis enim velit mollit.
+              Exercitation veniam consequat sunt nostrud amet.
+            </p>
+          </article>
+
+          <article class="flex flex-col gap-5 p-5 bg-amber-100">
+            <h3>Creating pixel perfect icons in Figma</h3>
+            <p>12 Feb 2020 || Figma, Icon Design</p>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat duis enim velit mollit.
+              Exercitation veniam consequat sunt nostrud amet.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="flex flex-col gap-5">
+        <h2>Featured works</h2>
+
+        <article>
+          <img src="./pic/dashboard.png" alt="" class="h-50" />
+          <div>
+            <h3>Designing Dashboards</h3>
+            <div>
+              <p>
+                <time datetime="2020">2020</time>
+              </p>
+              <p>Dashboard</p>
+            </div>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat duis enim velit mollit.
+              Exercitation veniam consequat sunt nostrud amet.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <img src="./pic/portrait-illustration.png" alt="" class="h-50" />
+          <div>
+            <h3>Vibrant Portraits of 2020</h3>
+            <div>
+              <p>
+                <time datetime="2020">2020</time>
+              </p>
+              <p>Illustration</p>
+            </div>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat duis enim velit mollit.
+              Exercitation veniam consequat sunt nostrud amet.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <img src="./pic/typography.png" alt="" class="h-50" />
+          <div>
+            <h3>36 Days of Malayalam type</h3>
+            <div>
+              <p>
+                <time datetime="2020">2018</time>
+              </p>
+              <p>Typography</p>
+            </div>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat duis enim velit mollit.
+              Exercitation veniam consequat sunt nostrud amet.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="text-center">
+      <p>Copyright ©2020 All rights reserved</p>
+    </footer>
+  </body>
+</html>
