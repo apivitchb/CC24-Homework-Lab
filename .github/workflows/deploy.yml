@@ -31,21 +31,30 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+     
       - name: Prepare website files
         run: |
           mkdir -p public/Homework
           mkdir -p public/Lab
 
+          # Copy root landing page
+          cp index.html public/
+
+          # Copy Homework
           cp -r Homework/Homework-HTML-CSS-01 public/Homework/
           cp -r Homework/Homework-HTML-CSS-02 public/Homework/
           cp -r Homework/Homework-HTML-CSS-03 public/Homework/
           cp -r Homework/Homework-HTML-CSS-04 public/Homework/
+          cp -r Homework/Homework-HTML-CSS-05 public/Homework/
+          cp -r Homework/Homework-HTML-CSS-06 public/Homework/
 
+          # Copy Lab
           cp -r Lab/Lab-HTML-CSS-01 public/Lab/
           cp -r Lab/Lab-HTML-CSS-02 public/Lab/
           cp -r Lab/Lab-HTML-CSS-03 public/Lab/
           cp -r Lab/Lab-HTML-CSS-03-Multiple-card public/Lab/
           cp -r Lab/Lab-HTML-CSS-04 public/Lab/
+
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
