@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC24 | Homework & Lab Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #dbeafe;
+            font-size: 1.1rem;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .card a {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #2563eb;
+            color: white;
+            padding: 9px 18px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .card a:hover {
+            background-color: #1d4ed8;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 60px;
+        }
+
+        footer a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CC24 Homework & Lab</h1>
+        <p>HTML & CSS Learning Portfolio</p>
+    </header>
+
+    <main>
+
+        <!-- Homework Section -->
+        <section>
+            <h2>Homework</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Homework 01</h3>
+                    <p>HTML & CSS - Personal Portfolio</p>
+                    <a href="./Homework/Homework-HTML-CSS-01/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Homework 02</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Homework/Homework-HTML-CSS-02/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Homework 03</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Homework/Homework-HTML-CSS-03/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Homework 04</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Homework/Homework-HTML-CSS-04/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Homework 05</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Homework/Homework-HTML-CSS-05/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Homework 06</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Homework/Homework-HTML-CSS-06/">View Project</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Lab Section -->
+        <section>
+            <h2>Laboratory</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Lab 01</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Lab/Lab-HTML-CSS-01/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Lab 02</h3>
+                    <p>HTML & CSS Practice</p>
+                    <a href="./Lab/Lab-HTML-CSS-02/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Lab 03</h3>
+                    <p>Multiple Card - Flexbox</p>
+                    <a href="./Lab/Lab-HTML-CSS-03/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Lab 03 - Multiple Card</h3>
+                    <p>HTML & CSS Card Layout</p>
+                    <a href="./Lab/Lab-HTML-CSS-03-Multiple-card/">View Project</a>
+                </div>
+
+                <div class="card">
+                    <h3>Lab 04</h3>
+                    <p>HTML & CSS Grid Layout</p>
+                    <a href="./Lab/Lab-HTML-CSS-04/">View Project</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CC24 Homework & Lab Portfolio</p>
+        <p>
+            Created by
+            <a href="https://github.com/apivitchb" target="_blank">
+                apivitchb
+            </a>
+        </p>
+        <p>&copy; 2026 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
