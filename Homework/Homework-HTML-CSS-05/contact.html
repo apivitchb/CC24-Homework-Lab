@@ -1,11 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    Contact
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/output.css" />
+    <title>Contact</title>
+  </head>
+  <body class="flex flex-col gap-10 min-h-screen">
+    <header class="flex-1">
+      <nav class="flex justify-end gap-5 mr-20 font-bold text-xl">
+        <a href="./works.html">Works</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./contact.html" class="text-pink-400">Contact</a>
+      </nav>
+    </header>
+
+    <section class="w-full max-w-300 flex flex-col flex-1 gap-10 px-20 mx-auto">
+      <h2 class="text-3xl font-bold mb-5">Contact</h2>
+      <div>
+        <h1 class="text-2xl font-semibold">Get in Touch</h1>
+        <p>Have a question or project in mind? Feel free to contact me.</p>
+        <div class="contact-details">
+          <p>Email: example@gmail.com</p>
+          <p>Phone: +66 123 456 789</p>
+        </div>
+      </div>
+      <div>
+        <form class="flex flex-col gap-5">
+            <div class="flex flex-col md:flex-row md:justify-end gap-2">
+                <label for="name">Full Name : </label>
+                <input type="text" id="name" required class="flex-1 border-2 md:max-w-[80%] w-full"/>
+            </div>
+            <div class="flex flex-col md:flex-row md:justify-end gap-2">
+                <label for="email">Email Address : </label>
+                <input type="email" id="email" required class="flex-1 border-2 md:max-w-[80%] w-full"/>
+            </div>
+            <div class="flex flex-col md:flex-row md:justify-end gap-2">
+                <label for="subject">Subject : </label>
+                <input type="text" id="subject" class="flex-1 border-2 md:max-w-[80%] w-full"/>
+            </div>
+            <div class="flex flex-col md:flex-row md:justify-end gap-2 md:h-50 h-100">
+                <label for="message">Message : </label>
+                <textarea id="message" required class="flex-1 border-2 md:max-w-[80%] w-full"></textarea>
+            </div>
+
+          <button type="submit" class="bg-pink-400 text-white py-2 px-4 rounded hover:bg-pink-500 cursor-pointer">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="text-center my-15">
+      <div class="flex justify-center gap-4">
+        <img
+          src="./pic/facebook.svg"
+          class="w-10 h-10 cursor-pointer"
+          alt="Facebook"
+        />
+        <img
+          src="./pic/instagram.svg"
+          class="w-10 h-10 cursor-pointer"
+          alt="Instagram"
+        />
+        <img
+          src="./pic/twitter.svg"
+          class="w-10 h-10 cursor-pointer"
+          alt="Twitter"
+        />
+        <img
+          src="./pic/linkedin.svg"
+          class="w-10 h-10 cursor-pointer"
+          alt="LinkedIn"
+        />
+      </div>
+      <p class="mt-4">Copyright ©2020 All rights reserved</p>
+    </footer>
+  </body>
+  y>
 </html>

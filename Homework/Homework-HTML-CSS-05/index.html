@@ -9,48 +9,55 @@
 
   <body class="flex flex-col gap-10 min-h-screen">
     <header class="flex-1">
-      <nav class="flex justify-end gap-5 mr-10">
+      <nav class="flex md:justify-end justify-center gap-5 md:mr-20 font-bold text-xl">
         <a href="./works.html">Works</a>
         <a href="./blog.html">Blog</a>
         <a href="./contact.html">Contact</a>
       </nav>
     </header>
 
-    <main class="flex-1 w-[80%] border-2 mx-auto max-w-300">
-      <section>
-        <div class="flex bg-amber-100 gap-10 justify-between items-center">
-          <div class="flex flex-col items-start gap-5">
-            <h1 class="text-3xl font-bold">
-              Hi, I am John, Creative Technologist
-            </h1>
-            <p>
-              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
-              amet sint. Velit officia consequat duis enim velit mollit.
-              Exercitation veniam consequat sunt nostrud amet.
-            </p>
-            <button class="px-5 py-2 bg-red-400">Download Resume</button>
-          </div>
+    <main class="flex flex-col gap-5 flex-1 w-full mx-auto max-w-300">
+      <section
+        class="flex flex-col-reverse md:flex-row gap-10 md:justify-between md:items-center pb-10 md:px-20 px-5"
+      >
+        <div class="flex flex-col flex-2 md:items-start items-center gap-5">
+          <h1 class="text-3xl font-bold text-center md:text-start">
+            Hi, I am John, Creative Technologist
+          </h1>
+          <p class="md:text-start text-center">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos,
+            inventore! Distinctio perspiciatis vel iusto saepe, earum minus
+            quibusdam architecto nisi nam, perferendis et ad deserunt corrupti
+            fuga iure. Dolorum distinctio cum nulla cupiditate, suscipit modi
+            exercitationem magni tempore facere, blanditiis quia, eius ab
+            similique assumenda voluptas natus saepe inventore possimus.
+          </p>
+          <button class="px-5 py-2 bg-red-400 text-white cursor-pointer">
+            Download Resume
+          </button>
+        </div>
 
+        <div class="flex-1 flex md:justify-end justify-center items-center">
           <img
-            class="w-30 h-30 object-cover rounded-full"
+            class="w-50 h-50 object-cover rounded-full"
             src="./pic/pokemon.jpg"
             alt="Profile image"
           />
         </div>
       </section>
 
-      <section class="bg-blue-300">
-        <header class="flex justify-between">
-          <h2>Recent post</h2>
-          <button>View all</button>
+      <section class="bg-blue-100 pb-10 md:px-20 px-5">
+        <header class="flex md:justify-between justify-center my-5">
+          <h2 class="text-xl text-center md:text-start">Recent posts</h2>
+          <button class="md:text-xl md:text-sky-400 md:cursor-pointer hidden md:inline-block">View all</button>
         </header>
 
-        <div class="flex gap-10">
-          <article class="flex flex-col gap-5 p-5 bg-amber-100">
+        <div class="flex flex-col md:flex-row gap-10">
+          <article class="flex flex-col gap-5 p-5 bg-white">
             <h3 class="text-2xl font-bold">
               Making a design system from scratch
             </h3>
-            <p>12 Feb 2020 || Design, Pattern</p>
+            <p>12 Feb 2020 &nbsp;|&nbsp; Design, Pattern</p>
             <p>
               Amet minim mollit non deserunt ullamco est sit aliqua dolor do
               amet sint. Velit officia consequat duis enim velit mollit.
@@ -58,9 +65,11 @@
             </p>
           </article>
 
-          <article class="flex flex-col gap-5 p-5 bg-amber-100">
-            <h3>Creating pixel perfect icons in Figma</h3>
-            <p>12 Feb 2020 || Figma, Icon Design</p>
+          <article class="flex flex-col gap-5 p-5 bg-white">
+            <h3 class="text-2xl font-bold">
+              Creating pixel perfect icons in Figma
+            </h3>
+            <p>12 Feb 2020 &nbsp;|&nbsp; Figma, Icon Design</p>
             <p>
               Amet minim mollit non deserunt ullamco est sit aliqua dolor do
               amet sint. Velit officia consequat duis enim velit mollit.
@@ -70,18 +79,24 @@
         </div>
       </section>
 
-      <section class="flex flex-col gap-5">
-        <h2>Featured works</h2>
+      <section class="flex flex-col gap-5 md:px-20 px-5">
+        <h2 class="text-xl md:text-start text-center">Featured works</h2>
 
-        <article>
-          <img src="./pic/dashboard.png" alt="" class="h-50" />
-          <div>
-            <h3>Designing Dashboards</h3>
-            <div>
+        <article
+          class="flex flex-col md:flex-row md:items-center items-center gap-5 pb-3 border-b-2 border-gray-400"
+        >
+          <img src="./pic/dashboard.png" alt="" class="md:h-45 h-80 w-125" />
+          <div class="flex flex-col gap-3">
+            <h3 class="text-2xl font-bold">Designing Dashboards</h3>
+            <div class="flex items-center gap-5">
               <p>
-                <time datetime="2020">2020</time>
+                <time
+                  datetime="2020"
+                  class="bg-blue-950 text-white rounded-2xl px-2"
+                  >2020</time
+                >
               </p>
-              <p>Dashboard</p>
+              <p class="text-gray-500">Dashboard</p>
             </div>
             <p>
               Amet minim mollit non deserunt ullamco est sit aliqua dolor do
@@ -91,15 +106,21 @@
           </div>
         </article>
 
-        <article>
-          <img src="./pic/portrait-illustration.png" alt="" class="h-50" />
-          <div>
-            <h3>Vibrant Portraits of 2020</h3>
-            <div>
+        <article
+          class="flex flex-col md:flex-row md:items-center items-center gap-5 pb-3 border-b-2 border-gray-400"
+        >
+          <img src="./pic/portrait-illustration.png" alt="" class="md:h-45 h-80 w-125" />
+          <div class="flex flex-col gap-3">
+            <h3 class="text-2xl font-bold">Vibrant Portraits of 2020</h3>
+            <div class="flex items-center gap-5">
               <p>
-                <time datetime="2020">2020</time>
+                <time
+                  datetime="2018"
+                  class="bg-blue-950 text-white rounded-2xl px-2"
+                  >2018</time
+                >
               </p>
-              <p>Illustration</p>
+              <p class="text-gray-500">Illustration</p>
             </div>
             <p>
               Amet minim mollit non deserunt ullamco est sit aliqua dolor do
@@ -109,15 +130,21 @@
           </div>
         </article>
 
-        <article>
-          <img src="./pic/typography.png" alt="" class="h-50" />
-          <div>
-            <h3>36 Days of Malayalam type</h3>
-            <div>
+        <article
+          class="flex flex-col md:flex-row md:items-center items-center gap-5 pb-3 border-b-2 border-gray-400"
+        >
+          <img src="./pic/typography.png" alt="" class="md:h-45 h-80 w-125" />
+          <div class="flex flex-col gap-3">
+            <h3 class="text-2xl font-bold">36 Days of Malayalam type</h3>
+            <div class="flex items-center gap-5">
               <p>
-                <time datetime="2020">2018</time>
+                <time
+                  datetime="2018"
+                  class="bg-blue-950 text-white rounded-2xl px-2"
+                  >2018</time
+                >
               </p>
-              <p>Typography</p>
+              <p class="text-gray-500">Typography</p>
             </div>
             <p>
               Amet minim mollit non deserunt ullamco est sit aliqua dolor do
@@ -129,8 +156,14 @@
       </section>
     </main>
 
-    <footer class="text-center">
-      <p>Copyright ©2020 All rights reserved</p>
+    <footer class="text-center my-15">
+      <div class="flex justify-center gap-4">
+        <img src="./pic/facebook.svg" class="w-10 h-10 cursor-pointer" alt="Facebook" />
+        <img src="./pic/instagram.svg" class="w-10 h-10 cursor-pointer" alt="Instagram" />
+        <img src="./pic/twitter.svg" class="w-10 h-10 cursor-pointer" alt="Twitter" />
+        <img src="./pic/linkedin.svg" class="w-10 h-10 cursor-pointer" alt="LinkedIn" />
+      </div>
+      <p class="mt-4">Copyright ©2020 All rights reserved</p>
     </footer>
   </body>
 </html>
